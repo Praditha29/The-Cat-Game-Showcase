@@ -7,8 +7,8 @@ Cat Adventure is a 2D Android game where players control a cat, collect randomly
 ## 🎥 Gameplay Demo
 
 <p align="center">
-  <a href="[PASTE_GAMEPLAY_VIDEO_LINK_HERE]">
-    <img src="./Screenshots/gameplay.jpeg" width="500">
+  <a href="Screenshots/gameplay_video.mp4">
+    <img src="./Screenshots/gameplay.jpeg" width="700">
   </a>
 </p>
 
@@ -20,11 +20,11 @@ Cat Adventure is a 2D Android game where players control a cat, collect randomly
 
 | Main Menu | Gameplay |
 |---|---|
-| <img src="Screenshots/main_menu.jpeg" width="250"> | <img src="Screenshots/gameplay.jpeg" width="250"> |
+| <img src="Screenshots/main_menu.jpeg" width="450"> | <img src="Screenshots/gameplay.jpeg" width="450"> |
 
 | Winning Screen | Losing Screen |
 |---|---|
-| <img src="Screenshots/win.jpeg" width="250"> | <img src="Screenshots/lose.jpeg" width="250"> |
+| <img src="Screenshots/win_panel.jpeg" width="450"> | <img src="Screenshots/lose_panel.jpeg" width="450"> |
 
 ## ✨ Features
 
